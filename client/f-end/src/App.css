@@ -1,0 +1,42 @@
+body {
+  margin: 0;
+  height: 100vh;
+  background-color: #d9b3b3 !important;
+  font-family: "Poppins", sans-serif;
+}
+
+.container {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+}
+
+h1 {
+  font-weight: 500;
+  color: #333;
+}
+
+.grid {
+  display: grid;
+  gap: 4px;
+  justify-content: center;
+}
+
+.cell {
+  width: 25px;
+  height: 25px;
+  border-radius: 6px;
+  border: 1px solid #e0e0e0;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.cell:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.15);
+}
